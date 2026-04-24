@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App -->
+    <string name="app_title">FilmKu</string>
+
+    <!-- Home -->
+    <string name="now_showing">Now Showing</string>
+    <string name="popular">Popular</string>
+    <string name="error_loading_data">Error loading data</string>
+    <string name="error_loading_more">Error loading more</string>
+    <string name="retry">Retry</string>
+
+    <!-- Details -->
+    <string name="play_trailer">Play Trailer</string>
+    <string name="section_description">Description</string>
+    <string name="section_cast">Cast</string>
+    <string name="label_length">Length</string>
+    <string name="label_language">Language</string>
+    <string name="label_status">Status</string>
+
+    <!-- Common -->
+    <string name="see_more">See more</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_menu">Menu</string>
+    <string name="cd_notifications">Notifications</string>
+    <string name="cd_nav_home">Home</string>
+    <string name="cd_nav_watchlist">Watchlist</string>
+    <string name="cd_play_trailer">Play Trailer</string>
+    <string name="cd_bookmark">Bookmark</string>
+    <string name="cd_back">Back</string>
+    <string name="cd_more">More</string>
+</resources>

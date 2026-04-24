@@ -1,0 +1,36 @@
+query GetMediaDetails($id: Int) {
+    Media(id: $id) {
+        id
+        title {
+            romaji
+            english
+        }
+        description
+        coverImage {
+            large
+        }
+        bannerImage
+        trailer {
+            id
+            site
+        }
+        genres
+        averageScore
+        episodes
+        duration
+        status
+        season
+        countryOfOrigin
+        characters(sort: [ROLE]) {
+            nodes {
+                id
+                name {
+                    full
+                }
+                image {
+                    medium
+                }
+            }
+        }
+    }
+}
